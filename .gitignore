@@ -1,0 +1,14 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# environments
+.venv/
+venv/
+env/
+
+# data (don't upload raw datasets)
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
